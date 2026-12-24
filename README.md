@@ -2,6 +2,8 @@
 
 **Ich mache aus offenen Daten Karten, Dienste und Anwendungen, die man direkt ausprobieren kann.**
 
+📫 **Kontakt:** [mwf102.mw@gmail.com](mailto:mwf102.mw@gmail.com)
+
 <img src="bilder/titelbild.webp" alt="Sechs Kartenausschnitte aus meinen Projekten: Geländeschummerung, Dresdner Zwinger im Liegenschaftskataster, Höhenrelief, Hamburg Hauptbahnhof vom eigenen Kartenserver, Vegetationsindex und Hamburger Hafen im Kataster">
 
 <sub>Alles aus meinen Projekten: [Gelände](https://github.com/wm87/dgm1_sn-opendata) · [Kataster Sachsen](https://github.com/wm87/alkis_sn-wms) · [Relief](https://github.com/wm87/raster-impress) · [eigener Kartenserver](https://github.com/wm87/switch2osm_germany) · [Vegetation](https://github.com/wm87/raster-impress) · [Kataster Hamburg](https://github.com/wm87/alkis_hh-wms)</sub>
@@ -122,6 +124,6 @@ Bei den aktuellen Webanwendungen arbeite ich mit KI (Claude Code), das steht auc
 
 ---
 
-Fragen, Fehler gefunden oder eine Idee? Am besten als Issue im passenden Projekt.
+Fragen, Fehler gefunden oder eine Idee? Schreib mir an [mwf102.mw@gmail.com](mailto:mwf102.mw@gmail.com) oder eröffne ein Issue im passenden Projekt.
 
 <sub>Kartendaten im Titelbild: © GeoSN, dl-de/by-2-0 · © Freie und Hansestadt Hamburg, LGV, dl-de/by-2-0 · © OpenStreetMap-Mitwirkende, ODbL. Alle Ausschnitte bearbeitet.</sub>
