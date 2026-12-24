@@ -1,6 +1,6 @@
 # Hallo, ich bin Matthias
 
-**Ich mache aus offenen Daten Karten, Dienste und Anwendungen, die man direkt ausprobieren kann.**
+**Ich baue Software von der Datenbank bis zur Karte im Browser, teste sie und probe den Ernstfall.**
 
 📫 **Kontakt:** [mwf102.mw@gmail.com](mailto:mwf102.mw@gmail.com)
 
@@ -12,9 +12,9 @@ Behörden veröffentlichen erstaunlich viel: Höhenmodelle, Liegenschaftskataste
 
 ## Was mich begeistert
 
+- **Software, die hält.** Meine Webanwendungen werden bei jeder Änderung automatisch getestet. Bei Datenbanken probe ich den Ernstfall: Daten absichtlich löschen und auf einen Zeitpunkt genau zurückholen.
 - **Offene Daten sichtbar machen.** Aus Textdateien mit Höhenpunkten wird ein Gelände, aus Wetterarchiven die Antwort, wie stark sich ein Ort erwärmt hat.
 - **Verstehen, was darunter läuft.** Deshalb baue ich GDAL und MapServer aus dem Quelltext, setze einen eigenen Kartenserver auf und zeichne eine Stadt in WebGL ohne 3D-Bibliothek.
-- **Den Ernstfall proben.** Daten absichtlich löschen und die Datenbank auf einen Zeitpunkt genau zurückholen. Erst dann weiß ich, dass die Sicherung etwas taugt.
 
 ## Zum Ausprobieren
 
